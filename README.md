@@ -27,3 +27,7 @@ Project Architeccture
 --sourceimgs
     -- *
   
+Test Plan: 
+Agile development on Windows OS 
+VS Code
+Tested with Windows Explorer to ensure interface accuracy
