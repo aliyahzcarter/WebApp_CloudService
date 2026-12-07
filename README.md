@@ -6,9 +6,10 @@ Critical Learning Objective: Analyze the difference between Web Server Deploymen
 Technical Skills Exercised: Cloudflare Cloud Services, HTML/CSS, Git Version Control
 
 Available Pages:
-Project introduction (index.html)
-Project/assignment progress page
+Project Introduction (index.html)
+Project/assignment progress page 
 Cloud OS architecture page
+Contact Form
 
 
 Project Requirements: 
