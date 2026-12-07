@@ -7,9 +7,9 @@ Technical Skills Exercised: Cloudflare Cloud Services, HTML/CSS, Git Version Con
 
 Available Pages:
 Project Introduction (index.html)
-Project/assignment progress page 
-Cloud OS architecture page
-Contact Form
+Project/assignment progress page (Progress.html)
+Cloud OS architecture page (archi.html)
+Contact Form (Contact.html)
 
 
 Project Requirements: 
